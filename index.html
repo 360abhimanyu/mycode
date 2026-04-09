@@ -3,10 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Animal World</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #f1c40f;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
 </head>
 <body>
-    <h1>my name is abhimanyu sharma</h1>
-    <h1>my school name is IIT </h1>
+
+<header>
+    <h1>Welcome to Animal World</h1>
+    <p>Explore different animals and their habitats</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#animals">Animals</a>
+    <a href="#about">About</a>
+</nav>
+
+<div class="container" id="animals">
+    <div class="card">
+        <h2>Lion</h2>
+        <img src="https://source.unsplash.com/600x400/?lion" alt="Lion">
+        <p>The lion is known as the king of the jungle. It is a powerful predator found mainly in Africa.</p>
+    </div>
+
+    <div class="card">
+        <h2>Elephant</h2>
+        <img src="https://source.unsplash.com/600x400/?elephant" alt="Elephant">
+        <p>Elephants are the largest land animals. They are known for their intelligence and strong memory.</p>
+    </div>
+
+    <div class="card">
+        <h2>Tiger</h2>
+        <img src="https://source.unsplash.com/600x400/?tiger" alt="Tiger">
+        <p>Tigers are majestic animals known for their stripes and strength. They are found in Asia.</p>
+    </div>
+</div>
+
+<div class="container" id="about">
+    <div class="card">
+        <h2>About This Website</h2>
+        <p>This website is created to provide basic information about animals. You can explore different species and learn about their habitats.</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Animal World | Created by You</p>
+</footer>
+
 </body>
 </html>
